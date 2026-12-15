@@ -1,0 +1,11 @@
+// Monturas de Faerûn. Archivo generado por herramientas/generar_mod.py; no editar a mano.
+
+new entry "MNT_AULLIDO_MANADA"
+type "StatusData"
+data "StatusType" "BOOST"
+using "PACK_HOWL_WOLF_DIRE"
+data "DisplayName" "he8831e18g86dfg5e2fga603g336588e6e0cd;1"
+data "Description" "he3344717g1654g5f90gab39gf08349118d01;1"
+data "Boosts" "ActionResource(Movement,3,0);Advantage(AttackRoll)"
+data "DescriptionParams" ""
+

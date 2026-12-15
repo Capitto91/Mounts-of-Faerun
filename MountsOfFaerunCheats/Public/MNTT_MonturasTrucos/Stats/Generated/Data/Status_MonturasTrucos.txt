@@ -1,0 +1,6 @@
+new entry "MNTT_PEDIR_TODAS_MAXIMO"
+type "StatusData"
+data "StatusType" "BOOST"
+data "DisplayName" ""
+data "StatusPropertyFlags" "DisableOverhead;DisableCombatlog;DisablePortraitIndicator"
+

@@ -1,0 +1,31 @@
+// Monturas de Faerûn. Archivo generado por herramientas/cria.py; no editar a mano.
+
+new entry "MNT_Montura_Paso_2"
+type "PassiveData"
+data "DisplayName" "hf3176587ga596g5afeg863cgbfaf4e6227c1;1"
+data "Description" "hd23fa575gb799g5740ga05egef545f9e435a;1"
+data "Icon" "PassiveFeature_FastMovement"
+data "Properties" "Highlighted"
+data "Boosts" "ActionResource(Movement,3,0)"
+
+new entry "MNT_Montura_Paso_3"
+type "PassiveData"
+data "DisplayName" "he193c566g33c1g58dcga07bg73cabee47cf8;1"
+data "Description" "hbd5bafc1ga056g5ba7g8757g3d1fb2f660e3;1"
+data "Icon" "PassiveFeature_FastMovement"
+data "Properties" "Highlighted"
+data "Boosts" "ActionResource(Movement,4,0)"
+
+new entry "MNT_Montura_Paso_4"
+type "PassiveData"
+data "DisplayName" "hed2bb3f4g701ag57e5ga1fdga5a26e733899;1"
+data "Description" "h76328617gefc3g5af1gbeb6g07e5e72d46ea;1"
+data "Icon" "PassiveFeature_FastMovement"
+data "Properties" "Highlighted"
+data "Boosts" "ActionResource(Movement,5,0)"
+
+new entry "MNT_VOLANDO_SIN_CUERPO_A_CUERPO"
+type "PassiveData"
+data "Properties" "IsHidden"
+data "Boosts" "UnlockSpellVariant(MNT_SinCuerpoACuerpoVolando(),ModifyUseCosts(Add,MNT_SinSalto,1,0))"
+

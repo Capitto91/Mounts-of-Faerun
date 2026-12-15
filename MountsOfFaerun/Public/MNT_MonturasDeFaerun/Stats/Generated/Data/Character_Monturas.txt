@@ -1,0 +1,82 @@
+// Monturas de Faerûn. Archivo generado por herramientas/generar_mod.py; no editar a mano.
+
+new entry "MNT_Pisadas_Rothe"
+type "Character"
+using "_Base"
+data "StepsType" "Hooves"
+
+new entry "MNT_Pisadas_Lobo"
+type "Character"
+using "_Base"
+data "StepsType" "Clawed"
+
+new entry "MNT_Pisadas_DientesDeSable"
+type "Character"
+using "_Base"
+data "StepsType" "Clawed"
+
+new entry "MNT_Pisadas_OsoLechuza"
+type "Character"
+using "_Base"
+data "StepsType" "Clawed"
+
+new entry "MNT_Pisadas_Huargo"
+type "Character"
+using "_Base"
+data "StepsType" "Clawed"
+
+new entry "MNT_Pisadas_Alosaurio"
+type "Character"
+using "_Base"
+data "StepsType" "Bare"
+
+new entry "MNT_Pisadas_DragonMuertoViviente"
+type "Character"
+using "_Base"
+data "StepsType" "Clawed"
+
+new entry "MNT_Pisadas_Grifo"
+type "Character"
+using "_Base"
+data "StepsType" "Clawed"
+
+new entry "MNT_Pisadas_Oso"
+type "Character"
+using "_Base"
+data "StepsType" "Clawed"
+
+new entry "MNT_Pisadas_DragonRojo"
+type "Character"
+using "_Base"
+data "StepsType" "Clawed"
+
+new entry "MNT_Pisadas_Jabali"
+type "Character"
+using "_Base"
+data "StepsType" "Hooves"
+
+new entry "MNT_Grifo_Prueba"
+type "Character"
+using "Panther"
+data "DefaultBoosts" "ProficiencyBonus(Skill, Perception);ProficiencyBonus(Skill, Stealth);BlockRegainHP(Undead;Construct);UnlockSpell(Projectile_Fly)"
+
+new entry "MNT_DragonMuertoViviente_Prueba"
+type "Character"
+using "Dragon_BronzeSkeletal"
+data "DefaultBoosts" "ProficiencyBonus(SavingThrow,Dexterity);ProficiencyBonus(SavingThrow,Constitution);ProficiencyBonus(SavingThrow,Wisdom);ProficiencyBonus(SavingThrow,Charisma);BlockRegainHP(Living;Construct)"
+data "ActionResources" "ActionPoint:1;BonusActionPoint:1;Movement:9;ReactionActionPoint:1"
+data "GameSize" "Large"
+
+new entry "MNT_DragonRojo_Suelta"
+type "Character"
+using "Dragon_AdultRed"
+data "ActionResources" "ActionPoint:1;BonusActionPoint:1;Movement:9;ReactionActionPoint:1"
+data "GameSize" "Large"
+
+new entry "MNT_DragonMuertoViviente_Suelta"
+type "Character"
+using "Dragon_BronzeSkeletal"
+data "DefaultBoosts" "ProficiencyBonus(SavingThrow,Dexterity);ProficiencyBonus(SavingThrow,Constitution);ProficiencyBonus(SavingThrow,Wisdom);ProficiencyBonus(SavingThrow,Charisma);BlockRegainHP(Living;Construct)"
+data "ActionResources" "ActionPoint:1;BonusActionPoint:1;Movement:9;ReactionActionPoint:1"
+data "GameSize" "Large"
+

@@ -1,0 +1,132 @@
+﻿<ls:UIWidget x:Name="WorldContextMenu"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:b="http://schemas.microsoft.com/xaml/behaviors"
+             xmlns:ls="clr-namespace:ls;assembly=Code"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             mc:Ignorable="d"
+             d:DesignHeight="2160" d:DesignWidth="3840" d:DataContext="{d:DesignInstance {x:Type ls:DCWidget}, IsDesignTimeCreatable=True}">
+
+    <!-- Monturas de Faerûn (del mod de proves, prueba 191): copia del WorldContextMenu.xaml del juego (Game.pak, Mods/MainUI/GUI/Pages) con una
+         sola diferencia: el ls:ContextMenu lleva una plantilla propia, copia de BaseContextMenu (DefaultTheme.Styles.xaml),
+         que debajo de las opciones del juego (ItemsPresenter) pone las de la montura (ItemsControl MNT_Opciones). Sus
+         datos (Titulo; Opciones: Texto y Pulsar) los pone MenuMontura.lua en el Tag del menú al abrirlo; sin Tag no se ve nada
+         de más. Cada opción copia el aspecto de GeneratedLSContextMenuItem. -->
+    <ls:LSEntityObject x:Name="WorldContextEntity" Visibility="{Binding DataContext.CurrentPlayer.UIData.ShowHud, ElementName=WorldContextMenu, Converter={StaticResource BoolToVisibleConverter}}"
+                   EntityRef="{Binding EntityHandle}" Context="World" Background="{x:Null}" HorizontalAlignment="Left" VerticalAlignment="Top" Width="10" Height="10"
+                   DataContext="{Binding CurrentPlayer.UIData.WorldContextMenu}">
+        <ls:LSEntityObject.RenderTransform>
+            <TranslateTransform X="{Binding Placement.X}" Y="{Binding Placement.Y}"/>
+        </ls:LSEntityObject.RenderTransform>
+        <b:Interaction.Triggers>
+            <b:DataTrigger Binding="{Binding Visible}" Value="True">
+                <b:InvokeCommandAction Command="{Binding ShowContextMenuCommand, ElementName=WorldContextMenu}" CommandParameter="{Binding ElementName=WorldContextEntity}"/>
+            </b:DataTrigger>
+        </b:Interaction.Triggers>
+        <ls:LSEntityObject.ContextMenu>
+            <ls:ContextMenu Style="{StaticResource BaseLSContextMenu}" Placement="Right">
+                <ls:ContextMenu.Template>
+                    <ControlTemplate TargetType="{x:Type ls:ContextMenu}">
+                        <Viewbox x:Name="ViewboxContainer" StretchDirection="DownOnly" MaxHeight="{Binding ActualHeight, ElementName=CanvasRoot}">
+                            <Grid>
+                                <ls:LSNineSliceImage ImageSource="pack://application:,,,/Core;component/Assets/ContextMenu/contextMenu_bg.png" Slices="50">
+                                    <StackPanel HorizontalAlignment="Left" VerticalAlignment="Center" Margin="30 40 30 30">
+                                        <ItemsPresenter x:Name="menuItems" HorizontalAlignment="Left"/>
+                                        <!-- prueba 193: título (nivel y experiencia) y opciones; MenuMontura.lua pone el contexto en MNT_Bloque.
+                                             prueba 195: bloque plegable «Equipar» (silla, petate, armadura): un ToggleButton que no cierra el
+                                             menú y despliega el ItemsControl MNT_Equipo. Las opciones y el plegable comparten plantilla. -->
+                                        <StackPanel x:Name="MNT_Bloque" HorizontalAlignment="Stretch"
+                                                    DataContext="{Binding Tag, RelativeSource={RelativeSource TemplatedParent}}">
+                                        <StackPanel.Resources>
+                                            <ControlTemplate x:Key="MNT_PlantillaOpcion" TargetType="{x:Type ButtonBase}">
+                                                <Grid Background="Transparent">
+                                                    <ls:LSNineSliceImage x:Name="bg" ImageSource="pack://application:,,,/Core;component/Assets/ContextMenu/contextMenu_itemFrame.png" Slices="48 40 48 1">
+                                                        <ls:LSNineSliceImage.Content>
+                                                            <StackPanel x:Name="content" Margin="0 0 28 5" Orientation="Horizontal">
+                                                                <Image x:Name="pointer" VerticalAlignment="Top" Margin="0 7 5 0" Visibility="Collapsed" Stretch="None" Source="{StaticResource CTXArrowImage}"/>
+                                                                <TextBlock x:Name="text" Text="{Binding Content, RelativeSource={RelativeSource TemplatedParent}}" Margin="20 0 17 0" TextWrapping="Wrap" Foreground="{StaticResource LS_ActivePanelFontColor}"/>
+                                                            </StackPanel>
+                                                        </ls:LSNineSliceImage.Content>
+                                                    </ls:LSNineSliceImage>
+                                                </Grid>
+                                                <ControlTemplate.Triggers>
+                                                    <Trigger Property="IsMouseOver" Value="True">
+                                                        <Setter TargetName="pointer" Property="Visibility" Value="Visible"/>
+                                                        <Setter TargetName="text" Property="Margin" Value="0"/>
+                                                        <Setter TargetName="text" Property="Foreground" Value="{StaticResource LS_tint100}"/>
+                                                        <Setter TargetName="bg" Property="ImageSource" Value="pack://application:,,,/Core;component/Assets/ContextMenu/contextMenu_itemSelector.png"/>
+                                                    </Trigger>
+                                                </ControlTemplate.Triggers>
+                                            </ControlTemplate>
+                                            <DataTemplate x:Key="MNT_PlantillaItem">
+                                                <Button x:Name="MNT_Opcion" Style="{x:Null}" Template="{StaticResource MNT_PlantillaOpcion}" Content="{Binding Texto}"
+                                                        Command="{Binding Pulsar}" Focusable="False" HorizontalAlignment="Stretch"
+                                                        Background="Transparent" BorderBrush="Transparent" BorderThickness="0">
+                                                    <b:Interaction.Triggers>
+                                                        <b:EventTrigger EventName="MouseEnter">
+                                                            <ls:LSPlaySound Sound="UI_Shared_Hover"/>
+                                                        </b:EventTrigger>
+                                                        <b:EventTrigger EventName="Click">
+                                                            <ls:LSPlaySound Sound="UI_HUD_ContextMenu_Select"/>
+                                                            <b:InvokeCommandAction Command="{Binding HideContextMenuCommand, RelativeSource={RelativeSource AncestorType={x:Type ls:UIWidget}}}"/>
+                                                        </b:EventTrigger>
+                                                    </b:Interaction.Triggers>
+                                                </Button>
+                                            </DataTemplate>
+                                        </StackPanel.Resources>
+                                        <TextBlock x:Name="MNT_Titulo" Text="{Binding Titulo}" Margin="20 6 17 4" TextWrapping="Wrap" Foreground="{StaticResource LS_tint100}">
+                                            <TextBlock.Style>
+                                                <Style TargetType="{x:Type TextBlock}">
+                                                    <Style.Triggers>
+                                                        <DataTrigger Binding="{Binding Titulo}" Value="">
+                                                            <Setter Property="Visibility" Value="Collapsed"/>
+                                                        </DataTrigger>
+                                                        <DataTrigger Binding="{Binding Titulo}" Value="{x:Null}">
+                                                            <Setter Property="Visibility" Value="Collapsed"/>
+                                                        </DataTrigger>
+                                                    </Style.Triggers>
+                                                </Style>
+                                            </TextBlock.Style>
+                                        </TextBlock>
+                                        <ItemsControl x:Name="MNT_Opciones" HorizontalAlignment="Stretch" Focusable="False" ItemsSource="{Binding Opciones}"
+                                                      ItemTemplate="{StaticResource MNT_PlantillaItem}"/>
+                                        <ToggleButton x:Name="MNT_Equipar" Style="{x:Null}" Template="{StaticResource MNT_PlantillaOpcion}" Content="{Binding TextoEquipar}"
+                                                      Focusable="False" HorizontalAlignment="Stretch" Background="Transparent" BorderBrush="Transparent" BorderThickness="0"
+                                                      Visibility="{Binding HayEquipo, Converter={StaticResource BoolToVisibleConverter}, FallbackValue=Collapsed}">
+                                            <b:Interaction.Triggers>
+                                                <b:EventTrigger EventName="MouseEnter">
+                                                    <ls:LSPlaySound Sound="UI_Shared_Hover"/>
+                                                </b:EventTrigger>
+                                                <b:EventTrigger EventName="Click">
+                                                    <ls:LSPlaySound Sound="UI_HUD_ContextMenu_Select"/>
+                                                </b:EventTrigger>
+                                            </b:Interaction.Triggers>
+                                        </ToggleButton>
+                                        <ItemsControl x:Name="MNT_Equipo" HorizontalAlignment="Stretch" Focusable="False" ItemsSource="{Binding Equipo}" Margin="24 0 0 0"
+                                                      ItemTemplate="{StaticResource MNT_PlantillaItem}"
+                                                      Visibility="{Binding IsChecked, ElementName=MNT_Equipar, Converter={StaticResource BoolToVisibleConverter}}"/>
+                                        </StackPanel>
+                                    </StackPanel>
+                                </ls:LSNineSliceImage>
+                                <ls:LSInputBinding BoundEvent="UICancel" Visibility="Collapsed" TriggerOnRelease="True" IsEnabled="True" PlayerId="{Binding DataContext.CurrentPlayer.PlayerId, RelativeSource={RelativeSource AncestorType={x:Type ls:UIWidget}}}"
+                                                   Command="{Binding HideContextMenuCommand, RelativeSource={RelativeSource AncestorType={x:Type ls:UIWidget}}}" />
+                                <b:Interaction.Triggers>
+                                    <b:EventTrigger EventName="Loaded">
+                                        <ls:LSPlaySound Sound="UI_HUD_ContextMenu_Open"/>
+                                        <!-- Tutorial UI Event - Context Menu Opened-->
+                                        <b:InvokeCommandAction Command="{Binding DataContext.TutorialEvent, RelativeSource={RelativeSource AncestorType={x:Type ls:UIWidget}}}" CommandParameter="59db3193-478a-4d85-af8c-2ab29d8dbf25"/>
+                                    </b:EventTrigger>
+                                    <b:DataTrigger Binding="{Binding DataContext.CurrentPlayer.IsTargetActionsGenerationEmpty, RelativeSource={RelativeSource AncestorType={x:Type ls:UIWidget}}}" Value="True">
+                                        <!-- Hide ContextMenu if no generated data for it -->
+                                        <b:InvokeCommandAction Command="{Binding HideContextMenuCommand, RelativeSource={RelativeSource AncestorType={x:Type ls:UIWidget}}}" />
+                                    </b:DataTrigger>
+                                </b:Interaction.Triggers>
+                            </Grid>
+                        </Viewbox>
+                    </ControlTemplate>
+                </ls:ContextMenu.Template>
+            </ls:ContextMenu>
+        </ls:LSEntityObject.ContextMenu>
+    </ls:LSEntityObject>
+</ls:UIWidget>

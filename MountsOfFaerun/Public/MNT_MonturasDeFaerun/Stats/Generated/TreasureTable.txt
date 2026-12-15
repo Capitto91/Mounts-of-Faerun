@@ -1,0 +1,180 @@
+new treasuretable "DEN_Weaponsmith_Trade"
+CanMerge 1
+new subtable "-1"
+object category "I_MNT_Silla_Montar",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Petate_Montura",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Armadura_Montura",1,0,0,0,0,0,0,0
+
+new treasuretable "DEN_Entrance_Trade"
+CanMerge 1
+new subtable "-1"
+object category "I_MNT_Silla_Montar",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Petate_Montura",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Armadura_Montura",1,0,0,0,0,0,0,0
+
+new treasuretable "DEN_Volo_Trade"
+CanMerge 1
+new subtable "-1"
+object category "I_MNT_Silla_Montar",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Petate_Montura",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Armadura_Montura",1,0,0,0,0,0,0,0
+
+new treasuretable "GOB_Quartermaster"
+CanMerge 1
+new subtable "-1"
+object category "I_MNT_Silla_Montar",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Petate_Montura",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Armadura_Montura",1,0,0,0,0,0,0,0
+
+new treasuretable "PLA_Tollhouse_SuppliesTrader"
+CanMerge 1
+new subtable "-1"
+object category "I_MNT_Silla_Montar",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Petate_Montura",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Armadura_Montura",1,0,0,0,0,0,0,0
+
+new treasuretable "CRE_Expeditioner_Trade"
+CanMerge 1
+new subtable "-1"
+object category "I_MNT_Silla_Montar",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Petate_Montura",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Armadura_Montura",1,0,0,0,0,0,0,0
+
+new treasuretable "CRE_GithQuartermistress_Trade"
+CanMerge 1
+new subtable "-1"
+object category "I_MNT_Silla_Montar",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Petate_Montura",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Armadura_Montura",1,0,0,0,0,0,0,0
+
+new treasuretable "UND_KC_Trader_Utility"
+CanMerge 1
+new subtable "-1"
+object category "I_MNT_Silla_Montar",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Petate_Montura",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Armadura_Montura",1,0,0,0,0,0,0,0
+
+new treasuretable "FOR_UnfortunateGnomeTrader"
+CanMerge 1
+new subtable "-1"
+object category "I_MNT_Silla_Montar",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Petate_Montura",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Armadura_Montura",1,0,0,0,0,0,0,0
+
+new treasuretable "DEN_Thieflings_Pickpocket_Trade"
+CanMerge 1
+new subtable "-1"
+object category "I_MNT_Silla_Montar",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Petate_Montura",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Armadura_Montura",1,0,0,0,0,0,0,0
+
+new treasuretable "HAV_HarperQuarterMaster"
+CanMerge 1
+new subtable "-1"
+object category "I_MNT_Silla_Montar",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Petate_Montura",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Armadura_Montura",1,0,0,0,0,0,0,0
+
+new treasuretable "HAV_UnfortunateGnome_Trade"
+CanMerge 1
+new subtable "-1"
+object category "I_MNT_Silla_Montar",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Petate_Montura",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Armadura_Montura",1,0,0,0,0,0,0,0
+
+new treasuretable "MOO_BugBearvendor_Trade"
+CanMerge 1
+new subtable "-1"
+object category "I_MNT_Silla_Montar",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Petate_Montura",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Armadura_Montura",1,0,0,0,0,0,0,0
+
+new treasuretable "HAV_Thiefling_Trade"
+CanMerge 1
+new subtable "-1"
+object category "I_MNT_Silla_Montar",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Petate_Montura",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Armadura_Montura",1,0,0,0,0,0,0,0
+
+new treasuretable "WYR_Danthelon_Trader"
+CanMerge 1
+new subtable "-1"
+object category "I_MNT_Silla_Montar",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Petate_Montura",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Armadura_Montura",1,0,0,0,0,0,0,0
+
+new treasuretable "WYR_FlamingFist_Quartermaster_Trade"
+CanMerge 1
+new subtable "-1"
+object category "I_MNT_Silla_Montar",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Petate_Montura",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Armadura_Montura",1,0,0,0,0,0,0,0
+
+new treasuretable "LOW_SteepsTrader_Armor"
+CanMerge 1
+new subtable "-1"
+object category "I_MNT_Silla_Montar",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Petate_Montura",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Armadura_Montura",1,0,0,0,0,0,0,0
+
+new treasuretable "LOW_SteepsTrader_Weapons"
+CanMerge 1
+new subtable "-1"
+object category "I_MNT_Silla_Montar",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Petate_Montura",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Armadura_Montura",1,0,0,0,0,0,0,0
+
+new treasuretable "WYR_Ironhand_Merchant"
+CanMerge 1
+new subtable "-1"
+object category "I_MNT_Silla_Montar",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Petate_Montura",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Armadura_Montura",1,0,0,0,0,0,0,0
+
+new treasuretable "WYR_Thiefling_Trade"
+CanMerge 1
+new subtable "-1"
+object category "I_MNT_Silla_Montar",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Petate_Montura",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_MNT_Armadura_Montura",1,0,0,0,0,0,0,0
+

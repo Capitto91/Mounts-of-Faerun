@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="8" revision="0" build="500" lslib_meta="v1,bswap_guids,lsf_keys_adjacency" />
+	<region id="config">
+		<node id="config">
+			<children>
+				<node id="entries">
+					<children>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="Assets/ActionResources_c/Icons/Highlight/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="56" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="56" />
+								</node>
+							</children>
+						</node>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="Assets/ActionResources_c/Icons/Missing/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="56" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="56" />
+								</node>
+							</children>
+						</node>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="Assets/ActionResources_c/Icons/Resources/Highlight/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="56" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="56" />
+								</node>
+							</children>
+						</node>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="Assets/ActionResources_c/Icons/Resources/Missing/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="56" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="56" />
+								</node>
+							</children>
+						</node>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="Assets/ActionResources_c/Icons/Resources/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="56" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="56" />
+								</node>
+							</children>
+						</node>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="Assets/ActionResources_c/Icons/Resources/Used/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="56" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="56" />
+								</node>
+							</children>
+						</node>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="Assets/ActionResources_c/Icons/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="56" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="56" />
+								</node>
+							</children>
+						</node>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="Assets/ActionResources_c/Icons/Used/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="56" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="56" />
+								</node>
+							</children>
+						</node>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="Assets/Shared/Resources/Highlight/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="48" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="48" />
+								</node>
+							</children>
+						</node>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="Assets/Shared/Resources/Missing/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="48" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="48" />
+								</node>
+							</children>
+						</node>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="Assets/Shared/Resources/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="48" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="48" />
+								</node>
+							</children>
+						</node>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="Assets/Shared/Resources/Used/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="48" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="48" />
+								</node>
+							</children>
+						</node>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="AssetsLowRes/ActionResources_c/Icons/Highlight/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="28" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="28" />
+								</node>
+							</children>
+						</node>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="AssetsLowRes/ActionResources_c/Icons/Missing/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="28" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="28" />
+								</node>
+							</children>
+						</node>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="AssetsLowRes/ActionResources_c/Icons/Resources/Highlight/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="28" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="28" />
+								</node>
+							</children>
+						</node>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="AssetsLowRes/ActionResources_c/Icons/Resources/Missing/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="28" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="28" />
+								</node>
+							</children>
+						</node>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="AssetsLowRes/ActionResources_c/Icons/Resources/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="28" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="28" />
+								</node>
+							</children>
+						</node>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="AssetsLowRes/ActionResources_c/Icons/Resources/Used/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="28" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="28" />
+								</node>
+							</children>
+						</node>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="AssetsLowRes/ActionResources_c/Icons/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="28" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="28" />
+								</node>
+							</children>
+						</node>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="AssetsLowRes/ActionResources_c/Icons/Used/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="28" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="28" />
+								</node>
+							</children>
+						</node>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="AssetsLowRes/Shared/Resources/Highlight/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="24" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="24" />
+								</node>
+							</children>
+						</node>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="AssetsLowRes/Shared/Resources/Missing/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="24" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="24" />
+								</node>
+							</children>
+						</node>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="AssetsLowRes/Shared/Resources/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="24" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="24" />
+								</node>
+							</children>
+						</node>
+						<node id="Object">
+							<attribute id="MapKey" type="FixedString" value="AssetsLowRes/Shared/Resources/Used/MNT_AccionMontura.png" />
+							<children>
+								<node id="entries">
+									<attribute id="h" type="int16" value="24" />
+									<attribute id="mipcount" type="int8" value="1" />
+									<attribute id="w" type="int16" value="24" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+			</children>
+		</node>
+	</region>
+</save>

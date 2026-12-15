@@ -1,0 +1,7 @@
+{
+    "RequiredVersion": 15,
+    "ModTable": "MNT_MonturasDeFaerun",
+    "FeatureFlags": [
+        "Lua"
+    ]
+}

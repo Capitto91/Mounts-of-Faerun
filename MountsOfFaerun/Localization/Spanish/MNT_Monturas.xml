@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+  <content contentuid="hb13da509g2823g55a7gb754gd23d2a9214a4" version="1">Montado</content>
+  <content contentuid="h890a5655g346bg5513g99a8gd7e08e032184" version="1">Cabalgas una montura.</content>
+  <content contentuid="h76c62d4fga383g5d5ag9fe1g80bb3e851bfb" version="1">Pisotear</content>
+  <content contentuid="hd45d5638g27e3g599bgaa32g8590cf917f89" version="1">El lobo aúlla: los aliados a 9 m ganan 3 m de movimiento y ventaja en sus ataques durante 1 turno. Una vez por combate.</content>
+  <content contentuid="h186b4da3g3f66g5514g822fgcdac517668a3" version="1">El huargo aúlla: los enemigos a 9 m que fallen Sabiduría quedan asustados 2 turnos. Una vez por combate.</content>
+  <content contentuid="hbceb2413g3f41g5ba1gb2b2gd1988120ae18" version="1">Un mordisco brutal: 2d6 perforante más tu modificador. Una vez por turno.</content>
+  <content contentuid="h5bbc9ce3g97a9g5fc9gac9bg09ff107d49c4" version="1">Ataque furtivo: solo con ventaja (o con un aliado junto al objetivo) y sin desventaja. Mordisco de 1d10 perforante y 1d8 de ácido, más 1d6 perforante por cada dos niveles de quien monta. Una vez por turno.</content>
+  <content contentuid="he0d3bf83g2e47g5b19g9bb2g4942661b3f0a" version="1">Camuflaje</content>
+  <content contentuid="h39a497f5ge0a0g5ddcg8947g8cd02e76158d" version="1">Tu montura se funde con el entorno: quedáis invisibles 10 turnos o hasta que ataquéis.</content>
+  <content contentuid="h844bd0b8gdc65g5d54gadcag84797a464336" version="1">Golpe de cola o garra en área: 3d8 contundente y derriba. Una vez por turno.</content>
+  <content contentuid="h47477131ga77cg5ad7g9b45g28902f77adc4" version="1">Zarpazo (2d8 cortante) y mordisco (1d8 perforante y 2d6 de relámpago, electrocuta). Una vez por turno.</content>
+  <content contentuid="h74ab4cacg1257g553dg8d7eg51e9de6c1732" version="1">Aliento de relámpago: 6d6 en un radio de 4 m (la mitad si se esquiva) y electrocuta. Una vez por descanso corto.</content>
+  <content contentuid="h4c4cafd3g5218g5e32gb508g187ba244bcd5" version="1">Los enemigos a 6 m que fallen Sabiduría quedan asustados 2 turnos. Una vez por descanso corto.</content>
+  <content contentuid="h7ade33b6gb8c2g5119ga1dcgf426296430c7" version="1">Descenso</content>
+  <content contentuid="h910c7981g5606g51c3ga425g633e3b4887db" version="1">Vuelas hasta un punto y, al aterrizar, empujas 3 m a quien esté cerca.</content>
+  <content contentuid="hc2f403d1g38e2g536dg8d79g269c16de49e5" version="1">Golpe de cola o garra en área: 3d8 contundente y derriba. Una vez por turno.</content>
+  <content contentuid="h58b0d423gaad9g531aga0bfg7fd48b57783d" version="1">Zarpazo (2d8 cortante) y mordisco (1d8 perforante y 2d6 de fuego, quema). Una vez por turno.</content>
+  <content contentuid="haf5f9093g61d6g56ceg8968ga010680e59bd" version="1">Aliento de fuego: 6d6 en un radio de 4 m (la mitad si se esquiva) y quema. Una vez por descanso corto.</content>
+  <content contentuid="hc3811e37gb64ag5765gba9egd3516ac6d3ad" version="1">Los enemigos a 6 m que fallen Sabiduría quedan asustados 2 turnos. Una vez por descanso corto.</content>
+  <content contentuid="h45563a05gd3eag5a3cgab4agb245f8fbc9af" version="1">Descenso</content>
+  <content contentuid="h8a14309bgf66bg5b87g82f1g194f9c2e8a30" version="1">Vuelas hasta un punto y, al aterrizar, empujas 3 m a quien esté cerca.</content>
+  <content contentuid="he8831e18g86dfg5e2fga603g336588e6e0cd" version="1">Aullido de la manada</content>
+  <content contentuid="he3344717g1654g5f90gab39gf08349118d01" version="1">3 m más de movimiento y ventaja en las tiradas de ataque.</content>
+  <content contentuid="h84f31deeg91ddg5ac4gb9a5g748cb14b42be" version="1">Montura: nivel 1</content>
+  <content contentuid="h30d3fb7fg2485g53e9g83ecg15a7c4b7de3b" version="1">Aún es joven: la mitad de grande. No se puede montar.</content>
+  <content contentuid="h8b20cd0cge0a1g5f33ga455ga87546995d88" version="1">Montura: nivel 2</content>
+  <content contentuid="hbce118fbgea02g579bgb184g0cae6c35b700" version="1">Ya ha crecido: se puede montar con la silla.</content>
+  <content contentuid="h0a557610g0d35g5eeag873eg2db1b9470b5a" version="1">Montura: nivel 3</content>
+  <content contentuid="h074cade0g86c5g5e0cgae10ga00cb5a40c03" version="1">Puede llevar el petate: alforjas.</content>
+  <content contentuid="h57f0229egf31dg5d3dg820cgf3cf19ae9813" version="1">Montura: nivel 4</content>
+  <content contentuid="h39d5215dgea0fg5fe6gbf04g7eb5450278a4" version="1">Adulta: puede llevar armadura.</content>
+  <content contentuid="hd42635abg82d4g54aegb4c2g20314252eb32" version="1">Cachorro</content>
+  <content contentuid="h9ff413e3g9a27g5167g9c6ag8c81471a0aca" version="1">Es pequeño.</content>
+  <content contentuid="h4deaf954g60deg57c1gb981g2152dac12966" version="1">¡Sube de nivel!</content>
+  <content contentuid="he052f4f6g1ec2g5254gbb5eg553ea9807bbc" version="1">Tu montura ha subido de nivel.</content>
+  <content contentuid="h9c2ec945g9ca6g5692g9f01ge524f383ac0d" version="1">Armadura de montura</content>
+  <content contentuid="he63bb09dg603bg5734g9172gc62f75c0ef23" version="1">15 puntos de vida temporales mientras dura el combate.</content>
+  <content contentuid="he2030cf0gee94g5673ga57dg6770a7df26c2" version="1">Montura de nivel 2</content>
+  <content contentuid="hf637c23egfba9g5c4fg80c8g1a3be3a637d2" version="1">Montas una montura de nivel 2: +3 m de movimiento y 1 Acción de montura.</content>
+  <content contentuid="hf3176587ga596g5afeg863cgbfaf4e6227c1" version="1">Paso de montura</content>
+  <content contentuid="hd23fa575gb799g5740ga05egef545f9e435a" version="1">Mientras montas tu montura (nivel 2): +3 m de movimiento. A nivel 2, +3 m; a nivel 3, +4 m; a nivel 4, +5 m.</content>
+  <content contentuid="h56a58aa5g1400g5421g8e84gfecc9e5374b6" version="1">Montura de nivel 3</content>
+  <content contentuid="h615a4ba6g4785g5ea3g9d6dg23717d34ecd4" version="1">Montas una montura de nivel 3: +4 m de movimiento y 1 Acción de montura.</content>
+  <content contentuid="he193c566g33c1g58dcga07bg73cabee47cf8" version="1">Paso de montura</content>
+  <content contentuid="hbd5bafc1ga056g5ba7g8757g3d1fb2f660e3" version="1">Mientras montas tu montura (nivel 3): +4 m de movimiento. A nivel 2, +3 m; a nivel 3, +4 m; a nivel 4, +5 m.</content>
+  <content contentuid="h291e4f80g9babg5fcdg9e01gd94fed764fcd" version="1">Montura de nivel 4</content>
+  <content contentuid="ha65e57a8gfff5g5c6bg9ea9gc713de5625e8" version="1">Montas una montura de nivel 4: +5 m de movimiento y 2 Acciónes de montura.</content>
+  <content contentuid="hed2bb3f4g701ag57e5ga1fdga5a26e733899" version="1">Paso de montura</content>
+  <content contentuid="h76328617gefc3g5af1gbeb6g07e5e72d46ea" version="1">Mientras montas tu montura (nivel 4): +5 m de movimiento. A nivel 2, +3 m; a nivel 3, +4 m; a nivel 4, +5 m.</content>
+  <content contentuid="hf234af7dgadd0g5491g8417g68e4ce502e77" version="1">Volar</content>
+  <content contentuid="hffc2edc6g831eg5ccdgba49g606e1db40f4f" version="1">Tu montura despega y vuela: +5 m de movimiento cada turno y el terreno difícil no te afecta. Mientras vuelas, en lugar de saltar puedes volar a un punto, y Volar se vuelve Aterrar.</content>
+  <content contentuid="hb009e4e8g96eag51f1g9c16g23959f32abfe" version="1">Aterrar</content>
+  <content contentuid="hacfc551ag5a2bg5095g831cgd98b60ce96d1" version="1">Tu montura vuelve a tierra. No cuesta nada.</content>
+  <content contentuid="h23f48d2cg288bg55c8g9efeg2bdc3fc6b765" version="1">Volando</content>
+  <content contentuid="h609df6cbg92d6g5e5dg81f1g44849c94b95b" version="1">Tu montura vuela: +5 m de movimiento cada turno y el terreno difícil no te afecta. Puedes volar a un punto en lugar de saltar.</content>
+  <content contentuid="h2a076090gcf14g5712g9254g52af45811d21" version="1">Volar</content>
+  <content contentuid="h9fa53c52gfc33g5bdcgbad9g651d5388edc3" version="1">Tu dragón despega y vuela: +5 m de movimiento cada turno y el terreno difícil no te afecta. Mientras vuelas, en lugar de saltar usa el vuelo de tu dragón, y Volar se vuelve Aterrar.</content>
+  <content contentuid="hdf8f0c97gc73ag5a41g8841g1d095f927902" version="1">Aterrar</content>
+  <content contentuid="h12e6a416ga487g5300gbf1cg7aa4c69e7b9a" version="1">Tu dragón vuelve a tierra. No cuesta nada.</content>
+  <content contentuid="hf048239agf032g5d9eg8d61gb1456d0e35cb" version="1">Volando</content>
+  <content contentuid="hae202c1cgf52cg5659ga315g02389ffb0c82" version="1">Tu montura vuela: +5 m de movimiento cada turno y el terreno difícil no te afecta. En lugar de saltar, usa el vuelo de tu dragón.</content>
+  <content contentuid="h7233f880gd334g5a45g9538g0e63a6f570b0" version="1">Montura: habilidad</content>
+  <content contentuid="h617c37c0g721fg5a30ga6f0g6025a9cc8577" version="1">Tu montura (nivel 2) te da esta habilidad mientras la montas.</content>
+  <content contentuid="h26cf24d0ga259g58b8gacfcgcc1594c6eacc" version="1">Montura: habilidad</content>
+  <content contentuid="h53a22193g03fbg5ca0g82bfge51af37fb59a" version="1">Tu montura (nivel 3) te da esta habilidad mientras la montas.</content>
+  <content contentuid="hca102fd4gb108g50e6ga7d1gee75bccfc42e" version="1">Montura: habilidad</content>
+  <content contentuid="h29a8b0bfg972eg5ff3gba82g873776c56fb6" version="1">Tu montura (nivel 4) te da esta habilidad mientras la montas.</content>
+  <content contentuid="h3db89626gea3bg51e5ga385gd34e38864d54" version="1">Montura: habilidad</content>
+  <content contentuid="h1890c55dg2c26g5419gb797g9e4e01bcf00c" version="1">Tu montura (nivel 4) te da esta habilidad mientras la montas con la armadura puesta.</content>
+  <content contentuid="h3d53f7aag78b7g57aegb7d5g115de56b9d5d" version="1">Montura: habilidad</content>
+  <content contentuid="ha50955degb76cg51ebg96e2g407a568eaa55" version="1">Tu montura (nivel 2) te da esta habilidad mientras la montas.</content>
+  <content contentuid="hcde90647ge4aeg57cag979dg28ef0f3ccfb5" version="1">Montura: habilidad</content>
+  <content contentuid="h2b887213g843fg5245g8cd1g0e3c74613cd0" version="1">Tu montura (nivel 3) te da esta habilidad mientras la montas.</content>
+  <content contentuid="h1b927c17gc079g5106g850bg5156efa1e2ed" version="1">Montura: habilidad</content>
+  <content contentuid="h4266a22fga734g55b0gba00g722c0181c85f" version="1">Tu montura (nivel 4) te da esta habilidad mientras la montas.</content>
+  <content contentuid="h92bb12abgd780g555eg9512gb2bf84f779aa" version="1">Montura: habilidad</content>
+  <content contentuid="h84024230g014fg5eabg9fcbga8b7122c5247" version="1">Tu montura (nivel 4) te da esta habilidad mientras la montas con la armadura puesta.</content>
+  <content contentuid="h524168e4g01d2g518aga5abg09f32d06b84c" version="1">Montura: habilidad</content>
+  <content contentuid="h8f8582e2gf00fg511ag99a4g8d90d91a624c" version="1">Tu montura (nivel 2) te da esta habilidad mientras la montas.</content>
+  <content contentuid="hf21b3526gcfc1g5fc4gbf91g9354a63f213d" version="1">Montura: habilidad</content>
+  <content contentuid="h93683ad4gaff3g526bg932fg8ed52761bf1f" version="1">Tu montura (nivel 3) te da esta habilidad mientras la montas.</content>
+  <content contentuid="h386bbd3dgd075g5d92ga88fg87911c2441c0" version="1">Montura: habilidad</content>
+  <content contentuid="hee3b3279g343eg58d1ga95dg81d7e8712b01" version="1">Tu montura (nivel 4) te da esta habilidad mientras la montas.</content>
+  <content contentuid="hf37c8844gefabg5f12gb2d1gf721ab2ab862" version="1">Montura: habilidad</content>
+  <content contentuid="h586a5b22g6a03g58bfga41fg0adf307ede0a" version="1">Tu montura (nivel 4) te da esta habilidad mientras la montas con la armadura puesta.</content>
+  <content contentuid="hfbaf8c17gbf2eg5780gac61gc4d977b9e8ca" version="1">Montura: habilidad</content>
+  <content contentuid="hf7b549b3ge06ag57b8gbd94gfa2a68645542" version="1">Tu montura (nivel 2) te da esta habilidad mientras la montas.</content>
+  <content contentuid="hbc238138g6984g5b0fg8729g0d2b5c9561ce" version="1">Montura: habilidad</content>
+  <content contentuid="h8f3438ecg1f72g5504g93c2g57421d0a8921" version="1">Tu montura (nivel 3) te da esta habilidad mientras la montas.</content>
+  <content contentuid="h36cfff9fgf439g559aga937gdefb25dcc3e4" version="1">Montura: habilidad</content>
+  <content contentuid="h1423c52bg980eg5363g858ege6c0645bc5fb" version="1">Tu montura (nivel 4) te da esta habilidad mientras la montas.</content>
+  <content contentuid="hb92fbbf5gc05bg5ac5g9a7bgde3c2546b66c" version="1">Montura: habilidad</content>
+  <content contentuid="h84122dd6g5aebg5f0cgaaa3g1c090250caa7" version="1">Tu montura (nivel 4) te da esta habilidad mientras la montas con la armadura puesta.</content>
+  <content contentuid="h8c7744c1g01e3g5e6cgb27bg06b937085388" version="1">Montura: habilidad</content>
+  <content contentuid="hf3b48b66gb3e7g5b1dga168g73d461d2bb9d" version="1">Tu montura (nivel 2) te da esta habilidad mientras la montas.</content>
+  <content contentuid="h9bf0c62fg3d06g5d8bg8d16g5638d483c3de" version="1">Montura: habilidad</content>
+  <content contentuid="hc2a0e291g2c19g54aeg9d58g3befff68a2e3" version="1">Tu montura (nivel 3) te da esta habilidad mientras la montas.</content>
+  <content contentuid="h8e7590bdg51a1g5a8ag96cfg568e38a81edd" version="1">Montura: habilidad</content>
+  <content contentuid="hc4d0c2fdg0a2eg5fffg9073g6e290cf77d57" version="1">Tu montura (nivel 4) te da esta habilidad mientras la montas.</content>
+  <content contentuid="h336abb3fgb2b4g5608g9f0cge7036235eda9" version="1">Montura: habilidad</content>
+  <content contentuid="he68ca3a7gb281g55eeg8829g2f4dc86e0e60" version="1">Tu montura (nivel 4) te da esta habilidad mientras la montas con la armadura puesta.</content>
+  <content contentuid="h54694a18g30d8g5e97g9398g37ddb3cc4c9e" version="1">Montura: habilidad</content>
+  <content contentuid="hdb5c3a3fg7c0cg552dg83b7g38c1970550b9" version="1">Tu montura (nivel 2) te da esta habilidad mientras la montas.</content>
+  <content contentuid="h6710cb26g90fbg579dgac2eg86d4d1ca3f79" version="1">Montura: habilidad</content>
+  <content contentuid="h8031dd82g2fd1g5803g9a9dg1a17b81805c8" version="1">Tu montura (nivel 3) te da esta habilidad mientras la montas.</content>
+  <content contentuid="heafd0d2dgeebcg5d0cg8dfcgbad3e893cd27" version="1">Montura: habilidad</content>
+  <content contentuid="hb776203bg6f43g5e60g9222g1da62eb3a236" version="1">Tu montura (nivel 4) te da esta habilidad mientras la montas.</content>
+  <content contentuid="h473ea245g947dg5405ga2ecg86340d7df4c9" version="1">Montura: habilidad</content>
+  <content contentuid="h841164f4g756bg5ac1ga2bbgda87fef8d35b" version="1">Tu montura (nivel 4) te da esta habilidad mientras la montas con la armadura puesta.</content>
+  <content contentuid="hb0c4bd04gb310g5769g92f1g1cdb1ccafa3e" version="1">Montura: habilidades</content>
+  <content contentuid="h8ef73385g37b5g5827g9416g1324b2376249" version="1">Tu montura adulta te da todas sus habilidades mientras la montas.</content>
+  <content contentuid="h9ee7fb6eg1a70g5786gb791g88c856000092" version="1">Montura: habilidad</content>
+  <content contentuid="h52a66b26gc4fag5c1bg986ag9343e826dc36" version="1">Tu montura (nivel 2) te da esta habilidad mientras la montas.</content>
+  <content contentuid="h85a6cc8cg7a19g5718g9313gfdff85a384c7" version="1">Montura: habilidad</content>
+  <content contentuid="hb03cda59g78c7g5dcdg9afcg2903953bdfaf" version="1">Tu montura (nivel 3) te da esta habilidad mientras la montas.</content>
+  <content contentuid="h62f7b3f7gbf5fg5332gba07g44c462ec8625" version="1">Montura: habilidad</content>
+  <content contentuid="h73bdc124g40bdg5fb7g8a3eg667e56b5930f" version="1">Tu montura (nivel 4) te da esta habilidad mientras la montas.</content>
+  <content contentuid="h7f528927gd473g571cgbfb2gba5987065ea5" version="1">Montura: vuelo</content>
+  <content contentuid="hcd04c4c7g6b98g58c4gbd79g7321a04f6dea" version="1">Tu montura (nivel 4) te da esta habilidad mientras la montas con la armadura puesta.</content>
+  <content contentuid="hc0fb885bg4bc0g5150gaec7g93dbe5e7d80d" version="1">Montura: habilidad</content>
+  <content contentuid="h65d68fb4g6282g5bc6g9079g76e4c06df455" version="1">Tu montura (nivel 2) te da esta habilidad mientras la montas.</content>
+  <content contentuid="h4be06269g4093g5945g9d64g245c8ca74d90" version="1">Montura: habilidad</content>
+  <content contentuid="h2194d0b1g6cafg51d5g976aga2ea9bc3b65b" version="1">Tu montura (nivel 3) te da esta habilidad mientras la montas.</content>
+  <content contentuid="h522c89e2g0821g5817g9408g1f0ce10e4ae6" version="1">Montura: habilidad</content>
+  <content contentuid="hca10926fgec53g5000ga1a7g56dbc61525a2" version="1">Tu montura (nivel 4) te da esta habilidad mientras la montas.</content>
+  <content contentuid="h5e8db5c5g56beg5487ga095gb2a12c7d9ec0" version="1">Montura: habilidad</content>
+  <content contentuid="h3e470d1cg5c37g58f3g9994gde1469778a2b" version="1">Tu montura (nivel 4) te da esta habilidad mientras la montas con la armadura puesta.</content>
+  <content contentuid="h05d21fd5ga7eag5c4bg92e1g81553f9df2cd" version="1">Montura: habilidades</content>
+  <content contentuid="h9e6879cag0c77g537ag8b31g8a33f1f6af65" version="1">Tu montura adulta te da todas sus habilidades mientras la montas.</content>
+  <content contentuid="hb1d5c07cg6ca9g50dagbcf2g05af79b324f3" version="1">Montura: habilidad</content>
+  <content contentuid="h31cdda17g6315g5875gbcb9g5010de531444" version="1">Tu montura (nivel 2) te da esta habilidad mientras la montas.</content>
+  <content contentuid="h95ada5b1g69fcg5d29g9ec4gf8852c3248ce" version="1">Montura: habilidad</content>
+  <content contentuid="hff01011eg3771g5492g81c7gc2a686f9e885" version="1">Tu montura (nivel 3) te da esta habilidad mientras la montas.</content>
+  <content contentuid="hbe27fc58g862dg506fg8c39g494ac933ccd3" version="1">Montura: habilidad</content>
+  <content contentuid="h1ce05facg5db3g54a5g84e8g03e46f108210" version="1">Tu montura (nivel 4) te da esta habilidad mientras la montas.</content>
+  <content contentuid="ha08f2c21gf0bbg5e60ga7e1g33b070c7ec45" version="1">Montura: habilidad</content>
+  <content contentuid="h928fe94eg17a7g59f5gaf73ga89dcca6e5c2" version="1">Tu montura (nivel 4) te da esta habilidad mientras la montas con la armadura puesta.</content>
+  <content contentuid="he4e03d03g0200g5e08gaa76g025c131eb62b" version="1">Tocar el cuerno: rothe</content>
+  <content contentuid="h591727fcgc733g51f7gbcfcg42a9350af490" version="1">La primera vez llega tu montura. Después: si está cerca, silbas y viene; si no, tocas el cuerno y aparece a tu lado.</content>
+  <content contentuid="h8291058dg8be0g5d4cg98c0gc611c13332b2" version="1">Tocar el cuerno: lobo</content>
+  <content contentuid="hb54a74c3gb020g506eg8027g24bb14bc366c" version="1">La primera vez llega tu montura. Después: si está cerca, silbas y viene; si no, tocas el cuerno y aparece a tu lado.</content>
+  <content contentuid="hfa1a0a00gfb89g5d4dgad03gf43d6d986453" version="1">Tocar el cuerno: dientes de sable</content>
+  <content contentuid="h16c9b229g688fg5befg8745g5c592b4cf914" version="1">La primera vez llega tu montura. Después: si está cerca, silbas y viene; si no, tocas el cuerno y aparece a tu lado.</content>
+  <content contentuid="h68cf518eg218eg59e2ga99fg06e171ca995b" version="1">Tocar el cuerno: oso lechuza</content>
+  <content contentuid="hbb35b501g99feg5b7cg9d04gefb105e8f9a4" version="1">La primera vez llega tu montura. Después: si está cerca, silbas y viene; si no, tocas el cuerno y aparece a tu lado.</content>
+  <content contentuid="h0704ebfeg0decg5418g8da1g4065e5d28084" version="1">Abrir el huevo</content>
+  <content contentuid="h598f1dc2gefe7g5b15g8c2cgcfcaf064c7f8" version="1">Si ya ha pasado un descanso largo, nace tu montura.</content>
+  <content contentuid="hf8fde548g9d80g5473gb36cg934663b480f0" version="1">Huevo de osolechuza</content>
+  <content contentuid="hef8408d1g0fc6g5f52g84f8g05c9de8191f7" version="1">Un huevo de la cueva del osolechuza. Nacerá tras un descanso largo: entonces, úsalo para abrirlo.</content>
+  <content contentuid="h03432e1bg0795g5f78gbb47g660185a02139" version="1">Tocar el cuerno: huargo</content>
+  <content contentuid="h1fd765a8g2616g5d7dg9ce8g3c806c28deea" version="1">La primera vez llega tu montura. Después: si está cerca, silbas y viene; si no, tocas el cuerno y aparece a tu lado.</content>
+  <content contentuid="h367a3ed1g83f0g5049g81bcg083493dc5d4c" version="1">Tocar el cuerno: alosaurio</content>
+  <content contentuid="h64313748g3fa2g5ba4gb915g75222c316be8" version="1">La primera vez llega tu montura. Después: si está cerca, silbas y viene; si no, tocas el cuerno y aparece a tu lado.</content>
+  <content contentuid="hbc54b262g62aag5e15g9ea4gd1eb0cdb4d35" version="1">Abrir el huevo</content>
+  <content contentuid="h4ed3c921g5731g5bd5gadbcge9b2f9f3b852" version="1">Si ya ha pasado un descanso largo, nace tu montura.</content>
+  <content contentuid="h9cca486dgda3cg5231gb9abga4c8a6b3a5d1" version="1">Huevo de alosaurio</content>
+  <content contentuid="h3ed67bb1g6fc3g597fg922dg9768607c8a3d" version="1">Lo llevaba Nere. Nacerá tras un descanso largo: entonces, úsalo para abrirlo.</content>
+  <content contentuid="h87e67e85gbec7g5cf5g83b1g626b9dd14eff" version="1">Tocar el cuerno: dragón muerto viviente</content>
+  <content contentuid="h355de3a8g763fg595ag9e55gd241a673f8bd" version="1">La primera vez llega tu montura. Después: si está cerca, silbas y viene; si no, tocas el cuerno y aparece a tu lado.</content>
+  <content contentuid="h20872d08gcd13g5b5egb570gc3894ed735b4" version="1">Tocar el cuerno: grifo blanco</content>
+  <content contentuid="h619196e9g7579g5690gbebaga0720689e96e" version="1">La primera vez llega tu montura. Después: si está cerca, silbas y viene; si no, tocas el cuerno y aparece a tu lado.</content>
+  <content contentuid="h95edda59g03f1g5f2fg86e5g9e66f4581377" version="1">Abrir el huevo</content>
+  <content contentuid="h2a3be7bdga8a5g5239g85dbg36d79f7b2cd4" version="1">Si ya ha pasado un descanso largo, nace tu montura.</content>
+  <content contentuid="h115406e5gd521g514agbdf5gc644d6a1e201" version="1">Huevo de grifo</content>
+  <content contentuid="h8d2d1cf8g15a7g5284gb1efga0820eb63caf" version="1">Un huevo del terrado de las águilas. Nacerá tras un descanso largo: entonces, úsalo para abrirlo.</content>
+  <content contentuid="h0d3449c5g7c6ag5e16gbae3g0c93ef3b527f" version="1">Tocar el cuerno: oso</content>
+  <content contentuid="h31c6b7c8gee92g5f2agb3bdga3a6ca525be5" version="1">La primera vez llega tu montura. Después: si está cerca, silbas y viene; si no, tocas el cuerno y aparece a tu lado.</content>
+  <content contentuid="h2cba6118gf7f3g57a8g9a90g57053475a610" version="1">Tocar el cuerno: dragón rojo</content>
+  <content contentuid="h23077c92g9297g5a21gbe10g357d1f458c31" version="1">La primera vez llega tu montura. Después: si está cerca, silbas y viene; si no, tocas el cuerno y aparece a tu lado.</content>
+  <content contentuid="h18141ed4g3cb2g510fgafe3gb3e8f0ab6d5d" version="1">Tocar el cuerno: jabalí</content>
+  <content contentuid="h143ba948g1c54g5926ga2e8g7cfb55a5fd25" version="1">La primera vez llega tu montura. Después: si está cerca, silbas y viene; si no, tocas el cuerno y aparece a tu lado.</content>
+  <content contentuid="h9490d067geebfg5530ga483gd706920a360c" version="1">Alforjas de la montura</content>
+  <content contentuid="h3cd4237eg57d0g57b6ga645ga923ea442c11" version="1">Lo que lleva tu montura en las alforjas del petate.</content>
+  <content contentuid="hf3b731f9g5ba1g5637g8207gc6f14996beab" version="1">Monturas: cría (pruebas)</content>
+  <content contentuid="hd885904bgfde1g5930g9d40gbcf29766117d" version="1">Retirado.</content>
+  <content contentuid="h0fd3aa9bg360fg5d50g89dfge7cad68281a8" version="1">Monturas: historia</content>
+  <content contentuid="h1ba9cd50g6a46g5c19gac49gb4b6972e593f" version="1">Retirado.</content>
+  <content contentuid="ha428137eg3003g5886ga3d1g9dd989b55ad9" version="1">Llamar montura</content>
+  <content contentuid="h16dceb52g913fg5dfcg9d1fg30d0d0b4dacb" version="1">Retirado.</content>
+  <content contentuid="had0faa31gb464g5217g9d84g669a6f1837fa" version="1">Acción de montura</content>
+  <content contentuid="hba0cca61g5073g52b2g8dd4g0524e1bfd1fc" version="1">Acción recuperable&lt;br&gt;El número de veces que tu montura puede usar una de sus habilidades.</content>
+  <content contentuid="h25df3ac1g4800g5cc5g9652g5527562227e3" version="1">Volando</content>
+  <content contentuid="h3bf87e21g44a6g5b46gb13cga4a503df392a" version="1">Mientras tu montura vuela no puede saltar (vuela a un punto) ni atacar cuerpo a cuerpo: aterriza primero (Aterrar no cuesta nada).</content>
+  <content contentuid="h0a86fcb0gb4c1g54d1ga84bg31eae7d1052f" version="1">%s · nivel %d (máximo)</content>
+  <content contentuid="h90ae7378g07beg5d8eg95ffg64100f555768" version="1">%s · nivel %d · %d/%d</content>
+  <content contentuid="ha1e198cfg1c99g57c3ga937g7826475e3781" version="1">No le gusta lo que llevas: come verduras, fruta, pan y hongos.</content>
+  <content contentuid="h8a424e2bg0fb6g5885g80f7gc9fd96e70411" version="1">No le gusta lo que llevas: come carne y pescado.</content>
+  <content contentuid="h21f447c8ge2fcg5282g847dg37c7a4049b4a" version="1">No le gusta lo que llevas.</content>
+  <content contentuid="h1df28d91g2e96g5376gaa1dgbb2b63ee7afc" version="1">No llevas comida.</content>
+  <content contentuid="hec098d8agb716g5470gb647g10a02f5fdc73" version="1">Tu dragón no lleva alforjas.</content>
+  <content contentuid="hca8364f3gc281g5bf6g924bgd3040e9ba2d8" version="1">Alforjas: a partir del nivel 3, con el petate.</content>
+  <content contentuid="h68aefddcg9435g53c3g91d6g1e1bdf1bde47" version="1">Alforjas: ponle el petate (Equipar).</content>
+  <content contentuid="h5e52ce03g8191g52cagac72g2a84dff76bd4" version="1">Las alforjas no se abren en combate.</content>
+  <content contentuid="hedaa63dbgce8fg52a8gb6e7g5ac4f72c2313" version="1">Las alforjas no se abren (detalle en el registro).</content>
+  <content contentuid="hb09ad1e7g92c2g5a5bgad0egdb90d1cb64f5" version="1">Aún es muy joven para montarla: nivel 2.</content>
+  <content contentuid="h33260377g0495g566cga8f0ge55b1953632c" version="1">Ponle la silla primero (Equipar).</content>
+  <content contentuid="h32337ba4g9db4g53aega8ccg0020218c3144" version="1">Tu dragón no lleva equipo.</content>
+  <content contentuid="h57d9e641g947dg50c0gaac0gc3ac2fa37f67" version="1">Quítale primero %s.</content>
+  <content contentuid="hcc55f530ga57fg5cefgb237g0958410fa43e" version="1">Ponle primero %s.</content>
+  <content contentuid="h012d2088gaca8g5017g9876g7e84ead28c24" version="1">Para %s hace falta el nivel %d.</content>
+  <content contentuid="h36457ce9ge52eg596eg89edg11842f470fca" version="1">No lleváis %s (se vende en las tiendas).</content>
+  <content contentuid="h04b8ea36g6b79g53b3g8a11g55b976b4bfc5" version="1">la silla</content>
+  <content contentuid="h7e5bc2bag07a4g5173ga8b3g2a7e20b38c42" version="1">el petate</content>
+  <content contentuid="h4c615b96g2f10g5679gac25gdab9f39d149a" version="1">la armadura</content>
+  <content contentuid="h758b996eg785cg5177g8bcdg9a82cd8b0e48" version="1">Aún no está listo: nacerá tras un descanso largo.</content>
+  <content contentuid="h9b585281g1971g5516ga9adg7529cedbdab9" version="1">El huevo no se abre (detalle en el registro).</content>
+  <content contentuid="h45c68e9fg8f12g554bgb867g80ccc8a665bd" version="1">El huevo se mueve: ya puedes abrirlo (úsalo).</content>
+  <content contentuid="he0f133f4gffb2g516ag800agc5ee27ac8d76" version="1">Los huevos se mueven: ya puedes abrirlos (úsalos).</content>
+  <content contentuid="h73949d42g7caeg5618g837bg08a678747dbf" version="1">No tienes montura: usa su cuerno o «Recibir».</content>
+  <content contentuid="hd397093eg3f31g513egb51cgb68fabebc49a" version="1">No tienes montura activa: usa su cuerno o «Recibir».</content>
+  <content contentuid="hbf46e1bdg46eag572dg82fcgdd4b2465403d" version="1">Baja de la montura primero.</content>
+  <content contentuid="h525406ecgc512g5499g96e7gadeee32ec4ba" version="1">No se ha podido viajar a %s.</content>
+  <content contentuid="h666dacc8gba32g51b7g9b72g37e451c0c684" version="1">Esta montura aún no está disponible para este cuerpo.</content>
+  <content contentuid="h0b4197d1gc56cg55d4g86e0gce3b26e256e5" version="1">Alimentar</content>
+  <content contentuid="h4189fdd0gb9eag5c3egb23egc200153c2317" version="1">Acariciar</content>
+  <content contentuid="h600e2747g3c8fg5422gad33g11916519a4e7" version="1">Alforjas</content>
+  <content contentuid="h1e143a4egbdcfg5948ga158g7f8e59fb1f64" version="1">Montar</content>
+  <content contentuid="hce7a5fd5g50c1g5e55g8dc5gcf52da1e3c06" version="1">Equipar</content>
+  <content contentuid="h849f210cgdccfg5e63gb6deg3c02ce34c8f7" version="1">Poner la silla</content>
+  <content contentuid="hd01e74b7g87fbg55b3ga534g7cb71474cd56" version="1">Quitar la silla</content>
+  <content contentuid="hd3ee48a3gc25bg52eag9b6ag400bbc242827" version="1">Poner el petate</content>
+  <content contentuid="h3d7e633dg7d41g58f7g865eg06bb380cbe4a" version="1">Quitar el petate</content>
+  <content contentuid="h3f41f8c8g122fg50eegaa76gc687e396e619" version="1">Poner la armadura</content>
+  <content contentuid="h59abc7ebg9924g573egbe47gd0093b1f89b8" version="1">Quitar la armadura</content>
+  <content contentuid="hddb47344ga78dg5c76gac5ag826784e4374c" version="1">Rothe</content>
+  <content contentuid="h372ed75cgba1ag5116g96f9g28e85ea56cc8" version="1">Lobo</content>
+  <content contentuid="h7193a457gc840g551dg9f01g83f7daecd0a1" version="1">Dientes de sable</content>
+  <content contentuid="h90bbd1fcgc491g5680g8916ga5af07676212" version="1">Oso lechuza</content>
+  <content contentuid="h3f222bf9g490bg5560ga2d4g4a9d6c86f74d" version="1">Huargo</content>
+  <content contentuid="h6b98f0cege396g55dfg8b7eg69636efd5822" version="1">Alosaurio</content>
+  <content contentuid="h011cff93gd848g5a74g9a64ga676098a19a0" version="1">Dragón muerto viviente</content>
+  <content contentuid="h552eedd6gdf67g59f0g87ffg3b37b6388eb5" version="1">Grifo blanco</content>
+  <content contentuid="hd7edf630gd6b7g528dg9a78gf74a06d39e3c" version="1">Oso</content>
+  <content contentuid="h9d89cc3agbd19g5045g9b0ag89a10725e891" version="1">Dragón rojo</content>
+  <content contentuid="hc6a8c17bg6f11g5e3cgb57fgdc9b3b509aa7" version="1">Jabalí</content>
+  <content contentuid="h9b80dedcgc91ag5907gad7ag3bba3f583f38" version="1">Montado en: rothe</content>
+  <content contentuid="h93076a43gbe7ag55fcg9c25g0e30bf9c4aa7" version="1">Montado en: lobo</content>
+  <content contentuid="h17e71825gfdd2g5236gb9d3gdb92c45c5240" version="1">Montado en: dientes de sable</content>
+  <content contentuid="hb8b17992g0f1bg5badgad00g48f1424fc206" version="1">Montado en: oso lechuza</content>
+  <content contentuid="hb3532961g1614g5234ga184gb79418b1d8b6" version="1">Montado en: huargo</content>
+  <content contentuid="hd1272e23g39e2g54fcg904bg3058229f0df0" version="1">Montado en: alosaurio</content>
+  <content contentuid="h3c95e065gb79ag58e4gad99gb2b18b912a08" version="1">Montado en: dragón muerto viviente</content>
+  <content contentuid="h7c1884b4g6a26g5f5bga0cag9dd9acd9b55e" version="1">Montado en: grifo blanco</content>
+  <content contentuid="hb29c2b41gb85ag5992gb931ga54b030d4baa" version="1">Montado en: oso</content>
+  <content contentuid="h4a4f0322g9ce5g5adbg95a2g13a73f219bf9" version="1">Montado en: dragón rojo</content>
+  <content contentuid="h1b681d8aga3dfg588egafadg31159d292f99" version="1">Montado en: jabalí</content>
+  <content contentuid="h0da48a8fgb568g5eefg9710g666dff1f905d" version="1">Monturas</content>
+  <content contentuid="h9996742eg0774g5d54g9a9cg8096b60be607" version="1">Montar y desmontar las monturas de Faerûn.</content>
+  <content contentuid="haea00536ge3aeg54d8g9601g8abb2a9a3f0d" version="1">Montar: rothe</content>
+  <content contentuid="h9edc0f30gda7eg5d5agbc21g6d4082955d6d" version="1">Te conviertes en jinete de un rothe: tú mismo, con tu aspecto, tu equipo y tus conjuros, sentado en su lomo.</content>
+  <content contentuid="hb1a495c0gd1beg51b6g8b8eg4a1c50ccb2ca" version="1">Montar: lobo</content>
+  <content contentuid="hbf6cf7b0g3f0dg5c02ga536gccfa0772fb69" version="1">Te conviertes en jinete de un lobo: tú mismo, con tu aspecto, tu equipo y tus conjuros, sentado en su lomo.</content>
+  <content contentuid="h6b69a09cge39eg576aga311g5894bced87e1" version="1">Montar: dientes de sable</content>
+  <content contentuid="h257d88c8gc3bag50e7gbcaagbec537881091" version="1">Te conviertes en jinete de un dientes de sable: tú mismo, con tu aspecto, tu equipo y tus conjuros, sentado en su lomo.</content>
+  <content contentuid="h0ac2d28ag22eeg527bgbc8fg18a80c7a0918" version="1">Montar: oso lechuza</content>
+  <content contentuid="h3f6f95d6gfcd2g5610gb513g8e612eb91a14" version="1">Te conviertes en jinete de un oso lechuza: tú mismo, con tu aspecto, tu equipo y tus conjuros, sentado en su lomo.</content>
+  <content contentuid="h23e3eeccg793ag58e9g99c9gd71c298dc457" version="1">Montar: huargo</content>
+  <content contentuid="h66e971e0g89c8g5c2dgb4cag16e2b2abeb68" version="1">Te conviertes en jinete de un huargo: tú mismo, con tu aspecto, tu equipo y tus conjuros, sentado en su lomo.</content>
+  <content contentuid="hd23b893dgf50bg5c93gbeefg43e06fe955c4" version="1">Montar: alosaurio</content>
+  <content contentuid="hd0edf8f2gab0eg5639g841dg54d1e3ded857" version="1">Te conviertes en jinete de un alosaurio: tú mismo, con tu aspecto, tu equipo y tus conjuros, sentado en su lomo.</content>
+  <content contentuid="h509b6e54g2cf3g5899gbf3fgb8ae9f2314a9" version="1">Montar: dragón muerto viviente</content>
+  <content contentuid="hf2271c14g2445g527fga8a2g193f1b9e0117" version="1">Te conviertes en jinete de un dragón muerto viviente: tú mismo, con tu aspecto, tu equipo y tus conjuros, sentado en su lomo.</content>
+  <content contentuid="ha355366dg1bc1g5f62ga9feg837dfe3ab771" version="1">Montar: grifo blanco</content>
+  <content contentuid="h0ddb162fg6efcg5b3bg9311g52cb9e3241b3" version="1">Te conviertes en jinete de un grifo blanco: tú mismo, con tu aspecto, tu equipo y tus conjuros, sentado en su lomo.</content>
+  <content contentuid="h3ce05f37gd405g5197g84e5gb2b1f7cb4601" version="1">Montar: oso</content>
+  <content contentuid="h254ef15eg0372g50dbg8ab1gf786352d918b" version="1">Te conviertes en jinete de un oso: tú mismo, con tu aspecto, tu equipo y tus conjuros, sentado en su lomo.</content>
+  <content contentuid="h2e4f4e27g9769g5426gbc7bge3ba4f363790" version="1">Montar: dragón rojo</content>
+  <content contentuid="hc953c92egfc22g5c48gaeb7gedf00f9f8645" version="1">Te conviertes en jinete de un dragón rojo: tú mismo, con tu aspecto, tu equipo y tus conjuros, sentado en su lomo.</content>
+  <content contentuid="hb0abf187ge957g5350g9e97gfcb83ea9a550" version="1">Montar: jabalí</content>
+  <content contentuid="h998cb962gc296g56e1g8464g338e4d1e0f89" version="1">Te conviertes en jinete de un jabalí: tú mismo, con tu aspecto, tu equipo y tus conjuros, sentado en su lomo.</content>
+  <content contentuid="h9bd40ddfge98dg5f42ga741g418a224dd38f" version="1">Desmontar</content>
+  <content contentuid="h850fe257ge8d1g529dgb9afg5a83d2854b09" version="1">Bajas de la montura y vuelves a tu forma normal.</content>
+  <content contentuid="h54f54de3g0acbg53ebg8e9eg02288fd5c45b" version="1">Desmontar</content>
+  <content contentuid="h0b9d72eegec27g55b7gb471g7e3a48b6c50d" version="1">Bajas de la montura y vuelves a tu forma normal.</content>
+  <content contentuid="h3c73a2c1g40e1g54d9g8a58g5850fb46bce2" version="1">Armas y conjuros de prueba</content>
+  <content contentuid="h5c46da79ga907g5e13g9341g4a8e2da6921c" version="1">Da a este personaje un arma de cada tipo y un escudo, y conjuros para probar las animaciones montado. Escribe en el registro lo que ha dado.</content>
+  <content contentuid="h5ae7e23ag5da7g5761g8b10gae2d4b69edb7" version="1">Cuerno de montura: rothe</content>
+  <content contentuid="h1cd42a25g6d4fg511cg8d0ag0b51a2cb01c0" version="1">La primera vez que lo tocas llega tu rothe, aún joven: críala hasta que se pueda montar. Después, la llama a tu lado. No se gasta.</content>
+  <content contentuid="he012fa22g13d9g5454g8ff2g503661624dc6" version="1">Cuerno de montura: lobo</content>
+  <content contentuid="h9ca1dcb6gc93dg5c7dg8b2egd7ac76e92386" version="1">La primera vez que lo tocas llega tu lobo, aún joven: críala hasta que se pueda montar. Después, la llama a tu lado. No se gasta.</content>
+  <content contentuid="hba65b38ag5ac9g586bgb062g4ba3a940c40d" version="1">Cuerno de montura: dientes de sable</content>
+  <content contentuid="h44f0c815g5b04g5d38gb93bgaba199bc57f2" version="1">La primera vez que lo tocas llega tu dientes de sable, aún joven: críala hasta que se pueda montar. Después, la llama a tu lado. No se gasta.</content>
+  <content contentuid="he5f6c88ag4a13g5006g96a4gd6b49263939e" version="1">Cuerno de montura: oso lechuza</content>
+  <content contentuid="h70e925d2g8169g5727g90d7g72653c3097f3" version="1">La primera vez que lo tocas llega tu oso lechuza, aún joven: críala hasta que se pueda montar. Después, la llama a tu lado. No se gasta.</content>
+  <content contentuid="h12a345a7g7644g5564ga8fcg257174469081" version="1">Cuerno de montura: huargo</content>
+  <content contentuid="h0c14488fgadc4g57e8gb9f6gcb269dcc3715" version="1">La primera vez que lo tocas llega tu huargo, aún joven: críala hasta que se pueda montar. Después, la llama a tu lado. No se gasta.</content>
+  <content contentuid="h6c954c96g6492g56dbg9521gb9c9bbaadc68" version="1">Cuerno de montura: alosaurio</content>
+  <content contentuid="hc125e00fg8435g52dcga787geca46b54adb8" version="1">La primera vez que lo tocas llega tu alosaurio, aún joven: críala hasta que se pueda montar. Después, la llama a tu lado. No se gasta.</content>
+  <content contentuid="he9274bebga5a3g5515gbbb8gf2163c44981d" version="1">Cuerno de montura: dragón muerto viviente</content>
+  <content contentuid="h32d827c8gdeccg5a41g8317gf88fcddd2dbf" version="1">Tócalo y tu dragón muerto viviente acude: montas al instante, con tu aspecto, tu equipo y tus conjuros. Cuesta una acción. No se gasta.</content>
+  <content contentuid="h510b93a9gcf1eg508dgb276g417b2916df4b" version="1">Cuerno de montura: grifo blanco</content>
+  <content contentuid="h7a8c4562geedcg545ag903fg293bc82b4820" version="1">La primera vez que lo tocas llega tu grifo blanco, aún joven: críala hasta que se pueda montar. Después, la llama a tu lado. No se gasta.</content>
+  <content contentuid="h3f7da66bg95e4g59c6g9b93g36e9add6c025" version="1">Cuerno de montura: oso</content>
+  <content contentuid="h4d8626cag957bg5769ga9fdg94ba431e6681" version="1">La primera vez que lo tocas llega tu oso, aún joven: críala hasta que se pueda montar. Después, la llama a tu lado. No se gasta.</content>
+  <content contentuid="h10c0250eg51d5g5e84ga375g678e609d6e4d" version="1">Cuerno de montura: dragón rojo</content>
+  <content contentuid="h88eb458bgaf22g5ebbg8957g917f28469100" version="1">Tócalo y tu dragón rojo acude: montas al instante, con tu aspecto, tu equipo y tus conjuros. Cuesta una acción. No se gasta.</content>
+  <content contentuid="h7d4a5473g641bg58f8g8f6bg84aa9d162340" version="1">Cuerno de montura: jabalí</content>
+  <content contentuid="hcfbb539ag7e66g5f59ga1a8gfd503df56a42" version="1">La primera vez que lo tocas llega tu jabalí, aún joven: críala hasta que se pueda montar. Después, la llama a tu lado. No se gasta.</content>
+  <content contentuid="h5deae4cfgbf92g5795g969dg844c306709b4" version="1">Silla de montar</content>
+  <content contentuid="h578ba2d1g750eg56b3ga08agd603456da337" version="1">Una silla de cuero con estribos, hecha para lomos de bestia. Con ella se puede montar una montura.</content>
+  <content contentuid="h12a1cc85gd818g51d8ga2deg2866fd7f28e2" version="1">Petate de montura</content>
+  <content contentuid="h657d5fc4g86ecg5432ga76dga87a5b109e20" version="1">Un petate enrollado que se ata a la grupa. Con él se puede acampar donde se detenga la montura.</content>
+  <content contentuid="h84027b38g58ccg589bgaf54gd50dc7a487e1" version="1">Armadura de montura</content>
+  <content contentuid="h68399e7eg79f2g51aagbbfdg5eac890abd30" version="1">Placas y cuero para proteger a la montura. Al empezar un combate, da puntos de golpe temporales.</content>
+</contentList>
