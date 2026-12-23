@@ -20,7 +20,7 @@
                 <node id="ModuleInfo">
                     <attribute id="Author" type="LSString" value="Capitto91"/>
                     <attribute id="CharacterCreationLevelName" type="FixedString" value=""/>
-                    <attribute id="Description" type="LSString" value="Optional cheats for Mounts of Faerûn: one button that gives you every mount at max level, fully equipped. Requires Mounts of Faerûn and Script Extender."/>
+                    <attribute id="Description" type="LSString" value="Optional cheats for Mounts of Faerûn: one button that gives you every mount's horn. Requires Mounts of Faerûn and Script Extender."/>
                     <attribute id="Folder" type="LSString" value="MNTT_MonturasTrucos"/>
                     <attribute id="LobbyLevelName" type="FixedString" value=""/>
                     <attribute id="MD5" type="LSString" value=""/>

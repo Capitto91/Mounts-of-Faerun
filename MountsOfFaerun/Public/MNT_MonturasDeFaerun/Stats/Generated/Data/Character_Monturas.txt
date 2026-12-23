@@ -55,6 +55,16 @@ type "Character"
 using "_Base"
 data "StepsType" "Hooves"
 
+new entry "MNT_Pisadas_BestiaTremula"
+type "Character"
+using "_Base"
+data "StepsType" "Clawed"
+
+new entry "MNT_Pisadas_Arana"
+type "Character"
+using "_Base"
+data "StepsType" "Spider"
+
 new entry "MNT_Grifo_Prueba"
 type "Character"
 using "Panther"

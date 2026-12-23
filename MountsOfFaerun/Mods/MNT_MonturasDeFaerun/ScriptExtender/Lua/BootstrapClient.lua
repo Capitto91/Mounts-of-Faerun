@@ -1,14 +1,26 @@
--- Monturas de Faerûn, cliente: copia el aspecto del personaje al visual de la montura antes de montar (Montura.lua).
-Ext.Require("MonturasDatos.lua")
-Ext.Require("TextosDatos.lua")     -- textos para el jugador (herramientas/textos_lua.py)
-Ext.Require("Textos.lua")         -- MNTTexto.T: esos textos en el idioma del juego
-Ext.Require("Registro.lua")       -- registro de monturas y cuerpos de otros mods
-Ext.Require("MonturaCliente.lua")
-Ext.Require("MenuMontura.lua")    -- menú del botón derecho sobre la montura de cría (Cria.lua)
-Ext.Require("AnimCuerposDatos.lua")   -- animaciones propias de los cuerpos pequeños: sus claves también se enlazan aquí
-Ext.Require("AnimCuerpos.lua")
-Ext.Require("RecuperarDatos.lua")     -- sin el gesto de salir de la forma salvaje al bajar (herramientas/recuperar.py)
-Ext.Require("Recuperar.lua")
-Ext.Require("SubirBajarCliente.lua")   -- subir y bajar: el modelo nuevo en su sitio (SubirBajar.lua)
-Ext.Require("Capes.lua")             -- registro de las monturas con dos capas (herramientas/capes.py)
-Ext.Require("VueloFoto.lua")          -- volar también en el modo foto
+-- Mounts of Faerûn, client. The order matters: each file uses the ones above it while it loads.
+Ext.Require("Shared/Common.lua")                  -- functions that several files use (MNTCommon)
+Ext.Require("Shared/Net.lua")                     -- network channels between the server and the clients (MNTNet)
+Ext.Require("Data/MountData.lua")                 -- mounts, bodies and seats (herramientas/generar_mod.py)
+Ext.Require("Data/TextData.lua")                  -- texts for the player (herramientas/textos_lua.py)
+Ext.Require("Shared/Text.lua")                    -- those texts in the language of the game
+Ext.Require("Shared/Registry.lua")                -- registry of mounts and bodies of other mods
+
+-- The rider's look on the mount
+Ext.Require("Client/Appearance/Materials.lua")
+Ext.Require("Client/Appearance/Slots.lua")
+Ext.Require("Client/Appearance/Appearance.lua")
+
+-- Right-click menu on a raised mount
+Ext.Require("Client/Menu/Noesis.lua")
+Ext.Require("Client/Menu/MenuOptions.lua")
+Ext.Require("Client/Menu/MenuTemplate.lua")
+Ext.Require("Client/Menu/MountMenu.lua")
+
+-- Animations
+Ext.Require("Data/BodyAnimationData.lua")         -- own animations of the small bodies: their keys are linked here too
+Ext.Require("Shared/BodyAnimations.lua")
+Ext.Require("Data/RecoveryData.lua")              -- no "leaving wild shape" gesture when dismounting (herramientas/recuperar.py)
+Ext.Require("Client/Recovery.lua")
+Ext.Require("Client/MountDismountClient.lua")     -- climbing on and off: the new model in its place
+Ext.Require("Client/PhotoModeFlight.lua")         -- flying in photo mode too

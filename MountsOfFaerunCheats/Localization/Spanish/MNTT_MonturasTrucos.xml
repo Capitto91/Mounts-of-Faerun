@@ -2,7 +2,13 @@
 <contentList>
   <content contentuid="h21086969g22a7g5eedgbb19ga3fe18a1d0ac" version="1">Monturas: trucos</content>
   <content contentuid="hcdb4438bg3386g518cga491gba10c33c7cf7" version="1">Trucos de Monturas de Faerûn.</content>
-  <content contentuid="h2a91e294g85a1g54c9gb1f4g13f26c89f234" version="1">Todas las monturas al máximo</content>
-  <content contentuid="hdff9111eg2f9eg5497g8863ge18337c93a0e" version="1">Te da los cuernos de todas las monturas y las deja en el nivel máximo, con silla, petate y armadura (los dragones no llevan equipo). Sale la que tenías activa; las demás, guardadas: llámalas con su cuerno.</content>
+  <content contentuid="h2a91e294g85a1g54c9gb1f4g13f26c89f234" version="1">Todos los cuernos</content>
+  <content contentuid="hdff9111eg2f9eg5497g8863ge18337c93a0e" version="1">Te da los cuernos de todas las monturas que aún no tienes. La primera vez que toques uno, llega su cría (los dragones, adultos).</content>
   <content contentuid="h18bdc465g81f1g504cg9530g52a40c920559" version="1">Falta el mod Monturas de Faerûn.</content>
+  <content contentuid="h1cf2aa5age577g5a76gb8fbgc34170d038dd" version="1">Nivel máximo</content>
+  <content contentuid="h4ddb73begdaa7g54c5g9602g2af3b6442f93" version="1">Sube al nivel máximo todas las monturas que ya tienes (las que aún no tienes, no: toca antes su cuerno).</content>
+  <content contentuid="h2a806741g3a4dg50ffg9e47g33f79d57b619" version="1">Comida para monturas</content>
+  <content contentuid="h51380fd1gf1e6g5155ga239g41ca94828f5a" version="1">Te da 500 salchichas (carne) y 500 manzanas (fruta) para alimentar a las monturas. Pesan unos 95 kg.</content>
+  <content contentuid="hbf3d37deg2eb5g518eg99abg8bc9172d2edf" version="1">Equipo de montura</content>
+  <content contentuid="h52e27c13g5e6cg51c1g9d9egdfa2ab43e39d" version="1">Te da una silla de montar, un petate y una armadura de montura.</content>
 </contentList>

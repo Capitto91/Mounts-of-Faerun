@@ -54,4 +54,7 @@ function MNT_SinCuerpoACuerpoVolando()
       | SpellId('MNT_Grifo_Target_Bite_Panther')
       | SpellId('MNT_Grifo_Target_JugularStrike_Panther')
       | SpellId('MNT_Grifo_Projectile_Pounce_Panther_Summon')
+      | SpellId('MNT_Quimera_Target_Bite_Panther')
+      | SpellId('MNT_Quimera_Target_JugularStrike_Panther')
+      | SpellId('MNT_Quimera_Projectile_Pounce_Panther_Summon')
 end

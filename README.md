@@ -16,7 +16,7 @@ the `.pak` release on Nexus Mods. Those assets are not here.
 | Folder | Mod |
 |---|---|
 | `MountsOfFaerun/` | Mounts of Faerûn (`MNT_MonturasDeFaerun`), the main mod |
-| `MountsOfFaerunCheats/` | Mounts of Faerûn - Cheats (`MNTT_MonturasTrucos`), optional: one button that gives every mount at max level |
+| `MountsOfFaerunCheats/` | Mounts of Faerûn - Cheats (`MNTT_MonturasTrucos`), optional: one button that gives every mount's horn |
 
 Each folder follows the layout of the game's `.pak`:
 
@@ -37,16 +37,28 @@ The main mod exposes its API to other Script Extender mods (server context):
 
 ```lua
 local MNT = Mods.MNT_MonturasDeFaerun
-MNT.Montar(character, "Rothe")        -- request mounting (async; false if the mount is unknown or already ridden)
-MNT.Desmontar(character)              -- dismount; true if the character was mounted
-MNT.PlazaDe(character)                -- nil, or { montura = "Rothe", genet = "ELF_F", n = 1, estado = "MNT_ROTHE_ELF_F_1" }
-MNT.Monturas()                        -- { { clave = "Rothe", nombre = "Rothe", pedir = "MNT_PEDIR_ROTHE" }, ... }
-MNT.CuerposDe("Rothe")                -- body variants available for that mount
-MNT.Suscribir("Montado", function(character, montura, genet) end)
-MNT.Suscribir("Desmontado", function(character, montura, genet) end)
-MNT.TodasMaximo(character)            -- every mount's horn, at max level and fully equipped (used by the Cheats mod)
-MNT.PonerEnBarra(character, { "MY_CONTAINER" })  -- put spells or containers on the character's hotbar
+MNT.Mount(character, "Rothe")         -- request mounting (async; returns false if the mount is unknown or already ridden)
+MNT.Mount(character, "Rothe", { "_Marfega", "_Armadura_" })  -- same, hiding the mount pieces whose visual name
+                                      -- contains those fragments (kept in the save until the next Mount)
+MNT.Dismount(character)               -- dismount; returns true if the character was mounted
+MNT.SeatOf(character)                 -- nil, or { mount = "Rothe", body = "ELF_F", seat = 1, status = "MNT_ROTHE_ELF_F_1" }
+MNT.Mounts()                          -- { { key = "Rothe", name = "Rothe", requestStatus = "MNT_PEDIR_ROTHE" }, ... }
+MNT.BodiesOf("Rothe")                 -- { "HUM_M", "ELF_FS", ... } body variants available for that mount
+MNT.Subscribe("Mounted", function(character, mount, body) end)
+MNT.Subscribe("Dismounted", function(character, mount, body) end)
+MNT.GiveAllMaxed(character)           -- every mount's horn, all at max level with saddle, bedroll and armour (not while
+                                      -- riding)
+MNT.GiveHorns(character)              -- every mount horn the character doesn't have yet; returns how many (what the
+                                      -- optional mod "Mounts of Faerûn - Cheats" calls)
+MNT.MaxOutMounts(character)           -- every mount the player already has, to max level; returns how many went up
+                                      -- (also called by the Cheats mod)
+MNT.AddToHotbar(character, { "MY_CONTAINER" })  -- put spells or containers on the character's hotbar
 ```
+
+`Mounted`/`Dismounted` are not raised when the mod rebuilds a mounted character's visual after loading a save.
+The API only grows: since 2026-12 the names are English, and the earlier Spanish names (`Montar`, `Desmontar`,
+`PlazaDe`, `Monturas`, `CuerposDe`, `Suscribir`, `TodasMaximo`, `DarCuernos`, `NivelMaximo`, `PonerEnBarra`) keep working
+as deprecated aliases.
 
 Without Script Extender, apply the request status from any spell, item, passive or status:
 

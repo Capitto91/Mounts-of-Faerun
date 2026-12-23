@@ -1,15 +1,19 @@
 <ls:StateMachine xmlns:ls="clr-namespace:ls;assembly=Code"
-              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
-    <!-- Monturas de Faerûn (del mod de proves, prueba 191): el estado PlayerWorldContext del juego (Mods/MainUI/GUI/StateMachines/Controller.xaml)
-         con la página WorldContextMenu.xaml de este mod (opciones de la montura en el menú del botón derecho). Sin esto el
-         juego no carga la página del mod (registro de la 191, primera ronda). WorldTooltips.xaml es una copia sin cambios
-         de la del juego, por si el juego solo busca en el mod que reemplaza el estado. -->
+                 xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Monturas de Faerûn (2026-12-17): página invisible con la plantilla del menú de la montura
+         (Pages/MNT_MenuPlantillas.xaml). Se AMPLÍA PlayerUIsHolder con un subestado propio, como Mazzle_Lib y PPMeter;
+         no se reemplaza ningún estado del juego (antes, PlayerWorldContext: chocaba con Enhanced World Tooltips). -->
     <ls:StateMachine.States>
-        <ls:State Name = "PlayerWorldContext" Layout = "Common" Owner = "Player" ModType="Override">
+        <ls:State Layout="Common" Owner="Player" Name="PlayerUIsHolder" ModType="Extend">
+            <ls:State.InitialSubstates>
+                <ls:InitialSubstate Name="MNT_MenuPlantillasEstado"/>
+            </ls:State.InitialSubstates>
+        </ls:State>
+
+        <ls:State Layout="Common" Owner="Player" Name="MNT_MenuPlantillasEstado">
             <ls:State.Widgets>
-                <ls:StateWidget Filename="WorldContextMenu.xaml" Layer="Notifications"/>
-                <ls:StateWidget Filename="WorldTooltips.xaml" Layer="HUD"/>
+                <ls:StateWidget Filename="MNT_MenuPlantillas.xaml" Layer="HUD"/>
             </ls:State.Widgets>
         </ls:State>
     </ls:StateMachine.States>
